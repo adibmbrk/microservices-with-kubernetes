@@ -1,0 +1,55 @@
+releases:
+  - name: rediscart
+    chart: charts/redis
+    values:
+      - values/redis-values.yaml
+
+  - name: email-service
+    chart: charts/microservice
+    values:
+      - values/email-service-values.yaml
+
+  - name: product-catalog-service
+    chart: charts/microservice
+    values:
+      - values/product-catalog-service-values.yaml
+
+  - name: currency-service
+    chart: charts/microservice
+    values:
+      - values/currency-service-values.yaml
+
+  - name: payment-service
+    chart: charts/microservice
+    values:
+      - values/payment-service-values.yaml
+
+  - name: shipping-service
+    chart: charts/microservice
+    values:
+      - values/shipping-service-values.yaml
+
+  - name: ad-service
+    chart: charts/microservice
+    values:
+      - values/ad-service-values.yaml
+
+  - name: recommendation-service
+    chart: charts/microservice
+    values:
+      - values/recommendation-service-values.yaml
+
+  - name: cart-service
+    chart: charts/microservice
+    values:
+      - values/cart-service-values.yaml
+
+  - name: checkout-service
+    chart: charts/microservice
+    values:
+      - values/checkout-service-values.yaml
+
+  - name: frontend-service
+    chart: charts/microservice
+    values:
+      - values/frontend-service-values.yaml

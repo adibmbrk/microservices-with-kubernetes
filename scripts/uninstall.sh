@@ -1,0 +1,11 @@
+helm uninstall frontend-service
+helm uninstall checkout-service
+helm uninstall cart-service
+helm uninstall recommendation-service
+helm uninstall ad-service
+helm uninstall shipping-service
+helm uninstall payment-service
+helm uninstall currency-service
+helm uninstall product-catalog-service
+helm uninstall email-service
+helm uninstall rediscart

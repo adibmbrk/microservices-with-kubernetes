@@ -1,0 +1,11 @@
+appName: product-catalog-service
+appImage: gcr.io/google-samples/microservices-demo/productcatalogservice
+appVersion: v0.8.0
+appReplicas: 2
+containerPort: 3550
+containerEnvVars:
+  - name: PORT
+    value: "3550"
+
+servicePort: 3550
+serviceType: ClusterIP

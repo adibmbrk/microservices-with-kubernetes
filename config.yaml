@@ -1,0 +1,12 @@
+# Manifests moved to Helm.
+#
+# Per-service values: values/<service-name>-values.yaml
+# Chart: charts/microservice
+#
+# Deploy all microservices (excludes Redis):
+#   ./scripts/deploy-microservices.sh
+#
+# Deploy a single service:
+#   helm upgrade --install email-service charts/microservice -f values/email-service-values.yaml
+#
+# Redis is not managed here; use charts/redis when configured.
